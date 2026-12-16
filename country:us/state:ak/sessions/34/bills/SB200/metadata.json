@@ -77,6 +77,16 @@
       }
     },
     {
+      "description": "(S) Minutes (SCRA)",
+      "date": "2026-02-10",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-16T19:29:54Z"
+      }
+    },
+    {
       "description": "(S) COMMUNITY & REGIONAL AFFAIRS at 01:30 PM BELTZ 105 (TSBldg)",
       "date": "2026-02-17",
       "organization_id": "~{\"classification\": \"upper\"}",
@@ -94,6 +104,16 @@
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-07-21T18:53:43Z"
+      }
+    },
+    {
+      "description": "(S) Minutes (SCRA)",
+      "date": "2026-02-17",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-16T19:29:54Z"
       }
     },
     {
@@ -1330,7 +1350,7 @@
     "division_id": "ocd-division/country:us/state:ak"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-11T02:05:32Z",
+    "logs_latest_update": "2026-12-16T19:29:54Z",
     "text_extraction_latest_update": "2026-12-12T23:39:16.865454Z",
     "text_extraction_from_logs_update": "2026-12-11T02:05:32Z"
   }
