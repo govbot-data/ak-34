@@ -197,6 +197,16 @@
       }
     },
     {
+      "description": "(S) Minutes (SCRA)",
+      "date": "2026-03-17",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-18T15:44:55Z"
+      }
+    },
+    {
       "description": "(S) CRA RPT CS 2NR 3DP NEW TITLE",
       "date": "2026-03-18",
       "organization_id": "~{\"classification\": \"upper\"}",
@@ -1069,7 +1079,7 @@
     "division_id": "ocd-division/country:us/state:ak"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-11T02:05:32Z",
+    "logs_latest_update": "2026-12-18T15:44:55Z",
     "text_extraction_latest_update": "2026-12-12T23:39:09.616665Z",
     "text_extraction_from_logs_update": "2026-12-11T02:05:32Z"
   }

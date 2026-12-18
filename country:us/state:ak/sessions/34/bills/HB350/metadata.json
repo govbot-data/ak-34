@@ -203,6 +203,16 @@
       }
     },
     {
+      "description": "(H) Minutes (HL&C)",
+      "date": "2026-04-22",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-18T15:44:56Z"
+      }
+    },
+    {
       "description": "(H) COSPONSOR(S): HALL",
       "date": "2026-04-24",
       "organization_id": "~{\"classification\": \"lower\"}",
@@ -507,7 +517,7 @@
     "division_id": "ocd-division/country:us/state:ak"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-11T02:05:32Z",
+    "logs_latest_update": "2026-12-18T15:44:56Z",
     "text_extraction_latest_update": "2026-12-12T23:38:34.320504Z",
     "text_extraction_from_logs_update": "2026-12-11T02:05:32Z"
   }
