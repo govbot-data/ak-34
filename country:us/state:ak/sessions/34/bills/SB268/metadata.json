@@ -62,6 +62,16 @@
       }
     },
     {
+      "description": "(S) Minutes (SCRA)",
+      "date": "2026-03-19",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-19T14:50:04Z"
+      }
+    },
+    {
       "description": "(S) COMMUNITY & REGIONAL AFFAIRS at 01:30 PM BELTZ 105 (TSBldg)",
       "date": "2026-05-07",
       "organization_id": "~{\"classification\": \"upper\"}",
@@ -484,7 +494,7 @@
     "division_id": "ocd-division/country:us/state:ak"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-15T05:34:46Z",
+    "logs_latest_update": "2026-12-19T14:50:04Z",
     "text_extraction_latest_update": "2026-12-15T05:35:26.250382Z",
     "text_extraction_from_logs_update": "2026-12-15T05:34:46Z"
   }

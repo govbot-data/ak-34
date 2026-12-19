@@ -64,6 +64,16 @@
       }
     },
     {
+      "description": "(H) Minutes (HL&C)",
+      "date": "2026-04-24",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-19T14:50:04Z"
+      }
+    },
+    {
       "description": "(H) LABOR & COMMERCE at 03:15 PM BARNES 124",
       "date": "2026-04-29",
       "organization_id": "~{\"classification\": \"lower\"}",
@@ -473,7 +483,7 @@
     "division_id": "ocd-division/country:us/state:ak"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-11T02:05:32Z",
+    "logs_latest_update": "2026-12-19T14:50:04Z",
     "text_extraction_latest_update": "2026-12-12T23:37:20.795122Z",
     "text_extraction_from_logs_update": "2026-12-11T02:05:32Z"
   }
