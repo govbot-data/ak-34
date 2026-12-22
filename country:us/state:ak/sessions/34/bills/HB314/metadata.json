@@ -130,6 +130,16 @@
       }
     },
     {
+      "description": "(H) Minutes (HFIN)",
+      "date": "2026-04-23",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-22T16:33:03Z"
+      }
+    },
+    {
       "description": "(H) FIN RPT 6DP 2NR 1AM",
       "date": "2026-04-24",
       "organization_id": "~{\"classification\": \"lower\"}",
@@ -1230,7 +1240,7 @@
     "division_id": "ocd-division/country:us/state:ak"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-11T02:05:32Z",
+    "logs_latest_update": "2026-12-22T16:33:03Z",
     "text_extraction_latest_update": "2026-12-12T23:37:49.468165Z",
     "text_extraction_from_logs_update": "2026-12-11T02:05:32Z"
   }

@@ -384,6 +384,16 @@
       }
     },
     {
+      "description": "(H) Minutes (HCRA)",
+      "date": "2026-04-28",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-22T16:33:04Z"
+      }
+    },
+    {
       "description": "(H) CROSS SPONSOR(S): HOLLAND",
       "date": "2026-04-29",
       "organization_id": "~{\"classification\": \"lower\"}",
@@ -441,6 +451,16 @@
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-07-21T18:53:43Z"
+      }
+    },
+    {
+      "description": "(H) Minutes (HCRA)",
+      "date": "2026-04-30",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-22T16:33:04Z"
       }
     },
     {
@@ -847,7 +867,7 @@
     "division_id": "ocd-division/country:us/state:ak"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-16T19:29:53Z",
+    "logs_latest_update": "2026-12-22T16:33:04Z",
     "text_extraction_latest_update": "2026-12-16T19:30:30.685931Z",
     "text_extraction_from_logs_update": "2026-12-16T19:29:53Z"
   }
