@@ -2,7 +2,7 @@
   "legislative_session": "34",
   "identifier": "SSCR1",
   "title": "Disapproving Executive Order No. 136.",
-  "from_organization": "~{\"classification\": \"lower\"}",
+  "from_organization": "~{\"classification\": \"upper\"}",
   "classification": [
     "concurrent resolution"
   ],

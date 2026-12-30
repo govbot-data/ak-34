@@ -547,6 +547,16 @@
       }
     },
     {
+      "description": "(S) Minutes (STRA)",
+      "date": "2026-05-05",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-30T07:09:28Z"
+      }
+    },
+    {
       "description": "(S) STA REFERRAL ADDED AFTER TRA",
       "date": "2026-05-12",
       "organization_id": "~{\"classification\": \"upper\"}",
@@ -574,6 +584,16 @@
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-07-21T18:53:46Z"
+      }
+    },
+    {
+      "description": "(S) Minutes (STRA)",
+      "date": "2026-05-12",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-30T07:09:28Z"
       }
     },
     {
@@ -1296,7 +1316,7 @@
     "division_id": "ocd-division/country:us/state:ak"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-11T02:05:32Z",
+    "logs_latest_update": "2026-12-30T07:09:28Z",
     "text_extraction_latest_update": "2026-12-12T23:38:45.003696Z",
     "text_extraction_from_logs_update": "2026-12-11T02:05:32Z"
   }

@@ -214,6 +214,16 @@
       }
     },
     {
+      "description": "(S) Minutes (SFIN)",
+      "date": "2026-04-09",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-30T07:09:28Z"
+      }
+    },
+    {
       "description": "(S) FINANCE at 01:30 PM SENATE FINANCE 532",
       "date": "2026-04-13",
       "organization_id": "~{\"classification\": \"upper\"}",
@@ -2356,7 +2366,7 @@
     "division_id": "ocd-division/country:us/state:ak"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-11T02:05:32Z",
+    "logs_latest_update": "2026-12-30T07:09:28Z",
     "text_extraction_latest_update": "2026-12-12T23:39:45.072420Z",
     "text_extraction_from_logs_update": "2026-12-11T02:05:32Z"
   }

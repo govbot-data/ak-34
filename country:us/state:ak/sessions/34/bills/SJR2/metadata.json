@@ -218,6 +218,16 @@
       }
     },
     {
+      "description": "(S) Minutes (SFIN)",
+      "date": "2026-02-17",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-30T07:09:29Z"
+      }
+    },
+    {
       "description": "(S) FIN RPT 4DP 2DNP 1NR",
       "date": "2026-02-18",
       "organization_id": "~{\"classification\": \"upper\"}",
@@ -1064,7 +1074,7 @@
     "division_id": "ocd-division/country:us/state:ak"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-11T02:05:32Z",
+    "logs_latest_update": "2026-12-30T07:09:29Z",
     "text_extraction_latest_update": "2026-12-12T23:39:57.991560Z",
     "text_extraction_from_logs_update": "2026-12-11T02:05:32Z"
   }

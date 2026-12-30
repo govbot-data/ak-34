@@ -148,6 +148,16 @@
       }
     },
     {
+      "description": "(S) Minutes (SFIN)",
+      "date": "2026-05-28",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-30T07:09:29Z"
+      }
+    },
+    {
       "description": "(S) FINANCE at 09:00 AM SENATE FINANCE 532",
       "date": "2026-05-29",
       "organization_id": "~{\"classification\": \"upper\"}",
@@ -228,6 +238,16 @@
       }
     },
     {
+      "description": "(S) Minutes (SFIN)",
+      "date": "2026-06-02",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-30T07:09:29Z"
+      }
+    },
+    {
       "description": "(S) FINANCE at 09:00 AM SENATE FINANCE 532",
       "date": "2026-06-03",
       "organization_id": "~{\"classification\": \"upper\"}",
@@ -265,6 +285,16 @@
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-07-21T18:53:46Z"
+      }
+    },
+    {
+      "description": "(S) Minutes (SFIN)",
+      "date": "2026-06-04",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-30T07:09:29Z"
       }
     },
     {
@@ -325,6 +355,16 @@
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-07-21T18:53:46Z"
+      }
+    },
+    {
+      "description": "(S) Minutes (SFIN)",
+      "date": "2026-06-08",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-30T07:09:29Z"
       }
     },
     {
@@ -812,7 +852,7 @@
     "division_id": "ocd-division/country:us/state:ak"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-11T02:05:32Z",
+    "logs_latest_update": "2026-12-30T07:09:29Z",
     "text_extraction_latest_update": "2026-12-12T23:38:40.114589Z",
     "text_extraction_from_logs_update": "2026-12-11T02:05:32Z"
   }
