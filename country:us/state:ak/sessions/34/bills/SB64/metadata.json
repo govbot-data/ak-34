@@ -938,6 +938,16 @@
       }
     },
     {
+      "description": "(H) Minutes (HFIN)",
+      "date": "2026-03-12",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-31T17:02:19Z"
+      }
+    },
+    {
       "description": "(H) FINANCE at 09:00 AM ADAMS 519",
       "date": "2026-03-13",
       "organization_id": "~{\"classification\": \"lower\"}",
@@ -2609,7 +2619,7 @@
     "division_id": "ocd-division/country:us/state:ak"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-24T16:22:28Z",
+    "logs_latest_update": "2026-12-31T17:02:19Z",
     "text_extraction_latest_update": "2026-12-24T16:23:20.473285Z",
     "text_extraction_from_logs_update": "2026-12-24T16:22:28Z"
   }
