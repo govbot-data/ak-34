@@ -238,17 +238,6 @@
   ],
   "documents": [
     {
-      "note": "Sponsor Statement",
-      "links": [
-        {
-          "url": "http://www.akleg.gov/basis/get_documents.asp?session=34&docid=5514",
-          "media_type": "pdf"
-        }
-      ],
-      "date": "",
-      "classification": ""
-    },
-    {
       "note": "HCR 2 Responses to Committee Quetsions From 4-22-25",
       "links": [
         {
@@ -347,6 +336,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-21T18:53:44Z",
     "text_extraction_latest_update": "2026-12-12T23:37:33.060068Z",
-    "text_extraction_from_logs_update": "2026-07-21T18:53:44Z"
+    "text_extraction_from_logs_update": "2026-07-21T18:53:44Z",
+    "content_latest_update": "2027-01-01T17:17:56Z"
   }
 }

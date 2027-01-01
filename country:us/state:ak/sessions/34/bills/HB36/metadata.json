@@ -1399,17 +1399,6 @@
   ],
   "documents": [
     {
-      "note": "Sponsor Statement",
-      "links": [
-        {
-          "url": "http://www.akleg.gov/basis/get_documents.asp?session=34&docid=15485",
-          "media_type": "pdf"
-        }
-      ],
-      "date": "",
-      "classification": ""
-    },
-    {
       "note": "HB 36 Explanation of Changes ver Q to ver E",
       "links": [
         {
@@ -2044,6 +2033,7 @@
   "_processing": {
     "logs_latest_update": "2026-12-15T05:34:45Z",
     "text_extraction_latest_update": "2026-12-15T05:35:28.155702Z",
-    "text_extraction_from_logs_update": "2026-12-15T05:34:45Z"
+    "text_extraction_from_logs_update": "2026-12-15T05:34:45Z",
+    "content_latest_update": "2027-01-01T17:17:56Z"
   }
 }

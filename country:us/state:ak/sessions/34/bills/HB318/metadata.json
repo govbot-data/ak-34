@@ -159,17 +159,6 @@
   ],
   "documents": [
     {
-      "note": "Sponsor Statement",
-      "links": [
-        {
-          "url": "http://www.akleg.gov/basis/get_documents.asp?session=34&docid=13116",
-          "media_type": "pdf"
-        }
-      ],
-      "date": "",
-      "classification": ""
-    },
-    {
       "note": "HB 318 Letter in Opposition - NetChoice 4.22.26",
       "links": [
         {
@@ -312,6 +301,7 @@
   "_processing": {
     "logs_latest_update": "2026-09-12T12:34:59Z",
     "text_extraction_latest_update": "2026-12-12T23:39:12.869485Z",
-    "text_extraction_from_logs_update": "2026-09-12T12:34:59Z"
+    "text_extraction_from_logs_update": "2026-09-12T12:34:59Z",
+    "content_latest_update": "2027-01-01T17:17:57Z"
   }
 }

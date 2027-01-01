@@ -350,17 +350,6 @@
   ],
   "documents": [
     {
-      "note": "Sponsor Statement",
-      "links": [
-        {
-          "url": "http://www.akleg.gov/basis/get_documents.asp?session=34&docid=8524",
-          "media_type": "pdf"
-        }
-      ],
-      "date": "",
-      "classification": ""
-    },
-    {
       "note": "SB 193 Int Delegation support for SB 193 and HB 147",
       "links": [
         {
@@ -686,6 +675,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-21T18:53:43Z",
     "text_extraction_latest_update": "2026-12-12T23:39:01.554321Z",
-    "text_extraction_from_logs_update": "2026-07-21T18:53:43Z"
+    "text_extraction_from_logs_update": "2026-07-21T18:53:43Z",
+    "content_latest_update": "2027-01-01T17:17:57Z"
   }
 }

@@ -1705,17 +1705,6 @@
   ],
   "documents": [
     {
-      "note": "Sponsor Statement",
-      "links": [
-        {
-          "url": "http://www.akleg.gov/basis/get_documents.asp?session=34&docid=15767",
-          "media_type": "pdf"
-        }
-      ],
-      "date": "",
-      "classification": ""
-    },
-    {
       "note": "HB 239 Explanation of Changes ver H to ver W",
       "links": [
         {
@@ -2449,6 +2438,7 @@
   "_processing": {
     "logs_latest_update": "2026-12-30T07:09:28Z",
     "text_extraction_latest_update": "2026-12-30T07:10:12.993740Z",
-    "text_extraction_from_logs_update": "2026-12-30T07:09:28Z"
+    "text_extraction_from_logs_update": "2026-12-30T07:09:28Z",
+    "content_latest_update": "2027-01-01T17:17:56Z"
   }
 }

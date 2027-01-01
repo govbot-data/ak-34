@@ -880,17 +880,6 @@
   ],
   "documents": [
     {
-      "note": "Sponsor Statement",
-      "links": [
-        {
-          "url": "http://www.akleg.gov/basis/get_documents.asp?session=34&docid=15817",
-          "media_type": "pdf"
-        }
-      ],
-      "date": "",
-      "classification": ""
-    },
-    {
       "note": "HB 314_Support_05 08 2026 Wiltfong",
       "links": [
         {
@@ -1242,6 +1231,7 @@
   "_processing": {
     "logs_latest_update": "2026-12-22T16:33:03Z",
     "text_extraction_latest_update": "2026-12-22T16:33:50.685254Z",
-    "text_extraction_from_logs_update": "2026-12-22T16:33:03Z"
+    "text_extraction_from_logs_update": "2026-12-22T16:33:03Z",
+    "content_latest_update": "2027-01-01T17:17:57Z"
   }
 }

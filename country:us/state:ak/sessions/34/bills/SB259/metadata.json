@@ -435,17 +435,6 @@
   ],
   "documents": [
     {
-      "note": "Sponsor Statement",
-      "links": [
-        {
-          "url": "http://www.akleg.gov/basis/get_documents.asp?session=34&docid=15198",
-          "media_type": "pdf"
-        }
-      ],
-      "date": "",
-      "classification": ""
-    },
-    {
       "note": "SB 259 Support Document - AML Letter 05.05.2026",
       "links": [
         {
@@ -805,6 +794,7 @@
   "_processing": {
     "logs_latest_update": "2026-12-18T15:44:55Z",
     "text_extraction_latest_update": "2026-12-18T15:46:03.372449Z",
-    "text_extraction_from_logs_update": "2026-12-18T15:44:55Z"
+    "text_extraction_from_logs_update": "2026-12-18T15:44:55Z",
+    "content_latest_update": "2027-01-01T17:17:56Z"
   }
 }

@@ -877,17 +877,6 @@
   ],
   "documents": [
     {
-      "note": "Sponsor Statement",
-      "links": [
-        {
-          "url": "http://www.akleg.gov/basis/get_documents.asp?session=34&docid=6591",
-          "media_type": "pdf"
-        }
-      ],
-      "date": "",
-      "classification": ""
-    },
-    {
       "note": "HJR 15 Emergency Fire Season Declaration 3.5.25",
       "links": [
         {
@@ -1095,6 +1084,7 @@
   "_processing": {
     "logs_latest_update": "2026-12-11T02:05:32Z",
     "text_extraction_latest_update": "2026-12-12T23:38:53.112864Z",
-    "text_extraction_from_logs_update": "2026-12-11T02:05:32Z"
+    "text_extraction_from_logs_update": "2026-12-11T02:05:32Z",
+    "content_latest_update": "2027-01-01T17:17:57Z"
   }
 }

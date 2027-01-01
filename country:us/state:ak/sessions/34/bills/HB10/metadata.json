@@ -1055,17 +1055,6 @@
   ],
   "documents": [
     {
-      "note": "Sponsor Statement",
-      "links": [
-        {
-          "url": "http://www.akleg.gov/basis/get_documents.asp?session=34&docid=14434",
-          "media_type": "pdf"
-        }
-      ],
-      "date": "",
-      "classification": ""
-    },
-    {
       "note": "HB 10 Explanation of Changes ver. N.A to ver. I 05.07.2026",
       "links": [
         {
@@ -1285,6 +1274,7 @@
   "_processing": {
     "logs_latest_update": "2026-12-07T22:18:35Z",
     "text_extraction_latest_update": "2026-12-12T23:38:36.230201Z",
-    "text_extraction_from_logs_update": "2026-12-07T22:18:35Z"
+    "text_extraction_from_logs_update": "2026-12-07T22:18:35Z",
+    "content_latest_update": "2027-01-01T17:17:57Z"
   }
 }

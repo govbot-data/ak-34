@@ -230,17 +230,6 @@
   ],
   "documents": [
     {
-      "note": "Sponsor Statement",
-      "links": [
-        {
-          "url": "http://www.akleg.gov/basis/get_documents.asp?session=34&docid=10218",
-          "media_type": "pdf"
-        }
-      ],
-      "date": "",
-      "classification": ""
-    },
-    {
       "note": "HB 290 HCR 10 Backup Time Limits on Gov Signature for Resolutions",
       "links": [
         {
@@ -361,6 +350,7 @@
   "_processing": {
     "logs_latest_update": "2026-09-25T14:02:54Z",
     "text_extraction_latest_update": "2026-12-12T23:39:49.903879Z",
-    "text_extraction_from_logs_update": "2026-09-25T14:02:54Z"
+    "text_extraction_from_logs_update": "2026-09-25T14:02:54Z",
+    "content_latest_update": "2027-01-01T17:17:56Z"
   }
 }

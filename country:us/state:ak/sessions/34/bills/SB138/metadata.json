@@ -222,17 +222,6 @@
   ],
   "documents": [
     {
-      "note": "Sponsor Statement",
-      "links": [
-        {
-          "url": "http://www.akleg.gov/basis/get_documents.asp?session=34&docid=6907",
-          "media_type": "pdf"
-        }
-      ],
-      "date": "",
-      "classification": ""
-    },
-    {
       "note": "SB 138 DOR Response to SFIN questions on SB 138 05.08.2025",
       "links": [
         {
@@ -449,6 +438,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-21T18:53:46Z",
     "text_extraction_latest_update": "2026-12-12T23:38:39.431904Z",
-    "text_extraction_from_logs_update": "2026-07-21T18:53:46Z"
+    "text_extraction_from_logs_update": "2026-07-21T18:53:46Z",
+    "content_latest_update": "2027-01-01T17:17:57Z"
   }
 }

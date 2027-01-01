@@ -552,17 +552,6 @@
   ],
   "documents": [
     {
-      "note": "Sponsor Statement",
-      "links": [
-        {
-          "url": "http://www.akleg.gov/basis/get_documents.asp?session=34&docid=5010",
-          "media_type": "pdf"
-        }
-      ],
-      "date": "",
-      "classification": ""
-    },
-    {
       "note": "HB 34 Amendment 2 Tomaszewski 031726",
       "links": [
         {
@@ -860,6 +849,7 @@
     "logs_latest_update": "2026-12-31T17:02:18Z",
     "text_extraction_latest_update": "2026-12-31T17:03:18.333273Z",
     "text_extraction_from_logs_update": "2026-12-31T17:02:18Z",
-    "text_extraction_from_content_update": ""
+    "text_extraction_from_content_update": "",
+    "content_latest_update": "2027-01-01T17:17:57Z"
   }
 }

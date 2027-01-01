@@ -357,17 +357,6 @@
   ],
   "documents": [
     {
-      "note": "Sponsor Statement",
-      "links": [
-        {
-          "url": "http://www.akleg.gov/basis/get_documents.asp?session=34&docid=2590",
-          "media_type": "pdf"
-        }
-      ],
-      "date": "",
-      "classification": ""
-    },
-    {
       "note": "SJR 6 Letters of Opposition received as of 3.21.25",
       "links": [
         {
@@ -620,6 +609,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-21T18:53:44Z",
     "text_extraction_latest_update": "2026-12-12T23:37:19.034015Z",
-    "text_extraction_from_logs_update": "2026-07-21T18:53:44Z"
+    "text_extraction_from_logs_update": "2026-07-21T18:53:44Z",
+    "content_latest_update": "2027-01-01T17:17:57Z"
   }
 }

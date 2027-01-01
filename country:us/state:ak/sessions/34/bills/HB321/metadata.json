@@ -259,17 +259,6 @@
   ],
   "documents": [
     {
-      "note": "Sponsor Statement",
-      "links": [
-        {
-          "url": "http://www.akleg.gov/basis/get_documents.asp?session=34&docid=10722",
-          "media_type": "pdf"
-        }
-      ],
-      "date": "",
-      "classification": ""
-    },
-    {
       "note": "H.32 to HB 321",
       "links": [
         {
@@ -533,6 +522,7 @@
   "_processing": {
     "logs_latest_update": "2026-12-11T02:05:32Z",
     "text_extraction_latest_update": "2026-12-12T23:39:27.664153Z",
-    "text_extraction_from_logs_update": "2026-12-11T02:05:32Z"
+    "text_extraction_from_logs_update": "2026-12-11T02:05:32Z",
+    "content_latest_update": "2027-01-01T17:17:57Z"
   }
 }

@@ -122,17 +122,6 @@
   ],
   "documents": [
     {
-      "note": "Sponsor Statement",
-      "links": [
-        {
-          "url": "http://www.akleg.gov/basis/get_documents.asp?session=34&docid=13196",
-          "media_type": "pdf"
-        }
-      ],
-      "date": "",
-      "classification": ""
-    },
-    {
       "note": "HB 236 Presentation Version A 4.2.26",
       "links": [
         {
@@ -220,6 +209,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-21T18:53:45Z",
     "text_extraction_latest_update": "2026-12-12T23:37:42.094811Z",
-    "text_extraction_from_logs_update": "2026-07-21T18:53:45Z"
+    "text_extraction_from_logs_update": "2026-07-21T18:53:45Z",
+    "content_latest_update": "2027-01-01T17:17:57Z"
   }
 }

@@ -211,17 +211,6 @@
   ],
   "documents": [
     {
-      "note": "Sponsor Statement",
-      "links": [
-        {
-          "url": "http://www.akleg.gov/basis/get_documents.asp?session=34&docid=10198",
-          "media_type": "pdf"
-        }
-      ],
-      "date": "",
-      "classification": ""
-    },
-    {
       "note": "SB235 - SCRA CS work draft version N",
       "links": [
         {
@@ -364,6 +353,7 @@
   "_processing": {
     "logs_latest_update": "2026-12-16T19:29:53Z",
     "text_extraction_latest_update": "2026-12-16T19:30:31.566735Z",
-    "text_extraction_from_logs_update": "2026-12-16T19:29:53Z"
+    "text_extraction_from_logs_update": "2026-12-16T19:29:53Z",
+    "content_latest_update": "2027-01-01T17:17:57Z"
   }
 }

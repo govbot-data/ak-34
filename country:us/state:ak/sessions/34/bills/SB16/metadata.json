@@ -307,17 +307,6 @@
   ],
   "documents": [
     {
-      "note": "Sponsor Statement",
-      "links": [
-        {
-          "url": "http://www.akleg.gov/basis/get_documents.asp?session=34&docid=9813",
-          "media_type": "pdf"
-        }
-      ],
-      "date": "",
-      "classification": ""
-    },
-    {
       "note": "SB16 ver. A",
       "links": [
         {
@@ -394,6 +383,7 @@
   "_processing": {
     "logs_latest_update": "2026-12-15T05:34:46Z",
     "text_extraction_latest_update": "2026-12-15T05:35:28.842545Z",
-    "text_extraction_from_logs_update": "2026-12-15T05:34:46Z"
+    "text_extraction_from_logs_update": "2026-12-15T05:34:46Z",
+    "content_latest_update": "2027-01-01T17:17:57Z"
   }
 }

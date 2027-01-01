@@ -468,17 +468,6 @@
   ],
   "documents": [
     {
-      "note": "Sponsor Statement",
-      "links": [
-        {
-          "url": "http://www.akleg.gov/basis/get_documents.asp?session=34&docid=12189",
-          "media_type": "pdf"
-        }
-      ],
-      "date": "",
-      "classification": ""
-    },
-    {
       "note": "HB 152 Backup 2026 Spring Revenue Forecast",
       "links": [
         {
@@ -940,6 +929,7 @@
   "_processing": {
     "logs_latest_update": "2026-09-23T13:55:02Z",
     "text_extraction_latest_update": "2026-12-12T23:39:40.573438Z",
-    "text_extraction_from_logs_update": "2026-09-23T13:55:02Z"
+    "text_extraction_from_logs_update": "2026-09-23T13:55:02Z",
+    "content_latest_update": "2027-01-01T17:17:56Z"
   }
 }

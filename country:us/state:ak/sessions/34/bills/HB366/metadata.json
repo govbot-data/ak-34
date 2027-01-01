@@ -119,17 +119,6 @@
   ],
   "documents": [
     {
-      "note": "Sponsor Statement",
-      "links": [
-        {
-          "url": "http://www.akleg.gov/basis/get_documents.asp?session=34&docid=14310",
-          "media_type": "pdf"
-        }
-      ],
-      "date": "",
-      "classification": ""
-    },
-    {
       "note": "HB 366 Oppose as of 042126 12pm",
       "links": [
         {
@@ -250,6 +239,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-21T18:53:44Z",
     "text_extraction_latest_update": "2026-12-12T23:39:28.521520Z",
-    "text_extraction_from_logs_update": "2026-07-21T18:53:44Z"
+    "text_extraction_from_logs_update": "2026-07-21T18:53:44Z",
+    "content_latest_update": "2027-01-01T17:17:56Z"
   }
 }

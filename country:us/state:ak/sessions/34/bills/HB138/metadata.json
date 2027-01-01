@@ -466,6 +466,16 @@
       }
     },
     {
+      "description": "(H) Minutes (HFIN)",
+      "date": "2026-05-18",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2027-01-01T17:17:56Z"
+      }
+    },
+    {
       "description": "(H) FINANCE at 08:00 AM ADAMS 519",
       "date": "2026-05-19",
       "organization_id": "~{\"classification\": \"lower\"}",
@@ -483,6 +493,16 @@
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-07-21T18:53:44Z"
+      }
+    },
+    {
+      "description": "(H) Minutes (HFIN)",
+      "date": "2026-05-19",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2027-01-01T17:17:56Z"
       }
     },
     {
@@ -590,17 +610,6 @@
     }
   ],
   "documents": [
-    {
-      "note": "Sponsor Statement",
-      "links": [
-        {
-          "url": "http://www.akleg.gov/basis/get_documents.asp?session=34&docid=16247",
-          "media_type": "pdf"
-        }
-      ],
-      "date": "",
-      "classification": ""
-    },
     {
       "note": "CSHB138 Ver G Sponsor Statement 5.14.26",
       "links": [
@@ -920,8 +929,9 @@
     "division_id": "ocd-division/country:us/state:ak"
   },
   "_processing": {
-    "logs_latest_update": "2026-08-26T08:54:25Z",
+    "logs_latest_update": "2027-01-01T17:17:56Z",
     "text_extraction_latest_update": "2026-12-12T23:37:25.338611Z",
-    "text_extraction_from_logs_update": "2026-08-26T08:54:25Z"
+    "text_extraction_from_logs_update": "2026-08-26T08:54:25Z",
+    "content_latest_update": "2027-01-01T17:17:56Z"
   }
 }

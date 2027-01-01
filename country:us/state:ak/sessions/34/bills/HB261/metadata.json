@@ -1181,17 +1181,6 @@
   ],
   "documents": [
     {
-      "note": "Sponsor Statement",
-      "links": [
-        {
-          "url": "http://www.akleg.gov/basis/get_documents.asp?session=34&docid=16256",
-          "media_type": "pdf"
-        }
-      ],
-      "date": "",
-      "classification": ""
-    },
-    {
       "note": "HB 261 Budget Timeline Handout 050126",
       "links": [
         {
@@ -2040,6 +2029,7 @@
   "_processing": {
     "logs_latest_update": "2026-12-18T15:44:55Z",
     "text_extraction_latest_update": "2026-12-18T15:46:05.143745Z",
-    "text_extraction_from_logs_update": "2026-12-18T15:44:55Z"
+    "text_extraction_from_logs_update": "2026-12-18T15:44:55Z",
+    "content_latest_update": "2027-01-01T17:17:56Z"
   }
 }
